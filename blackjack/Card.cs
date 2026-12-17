@@ -15,8 +15,20 @@ namespace blackjack
         public bool IsRed { get; set; }
         public bool IsHidden { get; set; }
         public bool IsFaceUp => !IsHidden;
-
-
+        public Card Copy()
+        {
+            return new Card
+            {
+                Rank = Rank,
+                Title = Title,
+                Suit = Suit,
+                Symbol = Symbol,
+                Value = Value,
+                LowValue = LowValue,
+                IsRed = IsRed,
+                IsHidden = false
+            };
+        }
         public override string ToString() => $"{Rank}{Symbol} ({Suit})";
     }
 }
