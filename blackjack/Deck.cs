@@ -19,5 +19,7 @@ namespace blackjack
             _template = cards;
             Reset();
         }
+        public int Count => _cards.Count;
+        public int Total => _template.Count;
     }
 }
