@@ -9,5 +9,15 @@ namespace blackjack
         private readonly List<Card> _template;
         private readonly List<Card> _cards = new();
         private readonly Random _random = new();
+        public Deck(List<Card> cards)
+        {
+            if (cards.Count == 0)
+            {
+                throw new ArgumentException("Колода не может быть пустой.", nameof(cards));
+            }
+
+            _template = cards;
+            Reset();
+        }
     }
 }
