@@ -35,5 +35,16 @@ namespace blackjack
                 (_cards[i], _cards[j]) = (_cards[j], _cards[i]);
             }
         }
+        public Card Draw()
+        {
+            if (_cards.Count == 0)
+            {
+                Reset();
+            }
+
+            Card card = _cards[0];
+            _cards.RemoveAt(0);
+            return card;
+        }
     }
 }
