@@ -21,5 +21,19 @@ namespace blackjack
         }
         public int Count => _cards.Count;
         public int Total => _template.Count;
+        public void Reset()
+        {
+            _cards.Clear();
+
+            foreach (Card card in _template)
+            {
+                _cards.Add(card.Copy());
+            }
+            for (int i = _cards.Count - 1; i > 0; i--)
+            {
+                int j = _random.Next(i + 1);
+                (_cards[i], _cards[j]) = (_cards[j], _cards[i]);
+            }
+        }
     }
 }
