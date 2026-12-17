@@ -1,0 +1,473 @@
+{
+	"deckName": "Стандартная колода — 52 карты",
+	"cards": [
+		{
+			"rank": "A",
+			"title": "Туз",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 11,
+			"lowValue": 1,
+			"isRed": false
+		},
+		{
+			"rank": "2",
+			"title": "Двойка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 2,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "3",
+			"title": "Тройка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 3,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "4",
+			"title": "Четвёрка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 4,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "5",
+			"title": "Пятёрка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 5,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "6",
+			"title": "Шестёрка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 6,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "7",
+			"title": "Семёрка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 7,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "8",
+			"title": "Восьмёрка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 8,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "9",
+			"title": "Девятка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 9,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "10",
+			"title": "Десятка",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "J",
+			"title": "Валет",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "Q",
+			"title": "Дама",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "K",
+			"title": "Король",
+			"suit": "Пики",
+			"symbol": "♠",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "A",
+			"title": "Туз",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 11,
+			"lowValue": 1,
+			"isRed": true
+		},
+		{
+			"rank": "2",
+			"title": "Двойка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 2,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "3",
+			"title": "Тройка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 3,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "4",
+			"title": "Четвёрка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 4,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "5",
+			"title": "Пятёрка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 5,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "6",
+			"title": "Шестёрка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 6,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "7",
+			"title": "Семёрка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 7,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "8",
+			"title": "Восьмёрка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 8,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "9",
+			"title": "Девятка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 9,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "10",
+			"title": "Десятка",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "J",
+			"title": "Валет",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "Q",
+			"title": "Дама",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "K",
+			"title": "Король",
+			"suit": "Черви",
+			"symbol": "♥",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "A",
+			"title": "Туз",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 11,
+			"lowValue": 1,
+			"isRed": true
+		},
+		{
+			"rank": "2",
+			"title": "Двойка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 2,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "3",
+			"title": "Тройка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 3,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "4",
+			"title": "Четвёрка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 4,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "5",
+			"title": "Пятёрка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 5,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "6",
+			"title": "Шестёрка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 6,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "7",
+			"title": "Семёрка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 7,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "8",
+			"title": "Восьмёрка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 8,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "9",
+			"title": "Девятка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 9,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "10",
+			"title": "Десятка",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "J",
+			"title": "Валет",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "Q",
+			"title": "Дама",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "K",
+			"title": "Король",
+			"suit": "Бубны",
+			"symbol": "♦",
+			"value": 10,
+			"lowValue": null,
+			"isRed": true
+		},
+		{
+			"rank": "A",
+			"title": "Туз",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 11,
+			"lowValue": 1,
+			"isRed": false
+		},
+		{
+			"rank": "2",
+			"title": "Двойка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 2,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "3",
+			"title": "Тройка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 3,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "4",
+			"title": "Четвёрка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 4,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "5",
+			"title": "Пятёрка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 5,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "6",
+			"title": "Шестёрка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 6,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "7",
+			"title": "Семёрка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 7,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "8",
+			"title": "Восьмёрка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 8,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "9",
+			"title": "Девятка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 9,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "10",
+			"title": "Десятка",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "J",
+			"title": "Валет",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "Q",
+			"title": "Дама",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		},
+		{
+			"rank": "K",
+			"title": "Король",
+			"suit": "Трефы",
+			"symbol": "♣",
+			"value": 10,
+			"lowValue": null,
+			"isRed": false
+		}
+	]
+}

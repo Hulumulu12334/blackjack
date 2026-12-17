@@ -31,4 +31,5 @@ namespace blackjack
         }
         public override string ToString() => $"{Rank}{Symbol} ({Suit})";
     }
+
 }
