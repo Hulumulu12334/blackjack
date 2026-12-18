@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace blackjack
+namespace blackjack.models
 {
     public enum GameState
     {

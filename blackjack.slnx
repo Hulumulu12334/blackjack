@@ -1,6 +1,3 @@
 <Solution>
-  <Folder Name="/Элементы решения/">
-    <File Path="cards.json" />
-  </Folder>
   <Project Path="blackjack/blackjack.csproj" />
 </Solution>
