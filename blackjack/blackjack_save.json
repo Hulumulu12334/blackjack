@@ -1,0 +1,76 @@
+{
+  "Balance": 300,
+  "Bet": 200,
+  "State": "RoundOver",
+  "Message": "\u0414\u0438\u043B\u0435\u0440 \u0432\u044B\u0438\u0433\u0440\u0430\u043B: 21 \u043F\u0440\u043E\u0442\u0438\u0432 17. \u041F\u043E\u0442\u0435\u0440\u044F\u043D\u043E 200.",
+  "PlayerCards": [
+    {
+      "Rank": "6",
+      "Title": "\u0428\u0435\u0441\u0442\u0451\u0440\u043A\u0430",
+      "Suit": "\u0427\u0435\u0440\u0432\u0438",
+      "Symbol": "\u2665",
+      "Value": 6,
+      "LowValue": null,
+      "IsRed": true,
+      "IsHidden": false,
+      "IsFaceUp": true
+    },
+    {
+      "Rank": "A",
+      "Title": "\u0422\u0443\u0437",
+      "Suit": "\u0422\u0440\u0435\u0444\u044B",
+      "Symbol": "\u2663",
+      "Value": 11,
+      "LowValue": 1,
+      "IsRed": false,
+      "IsHidden": false,
+      "IsFaceUp": true
+    }
+  ],
+  "DealerCards": [
+    {
+      "Rank": "3",
+      "Title": "\u0422\u0440\u043E\u0439\u043A\u0430",
+      "Suit": "\u0427\u0435\u0440\u0432\u0438",
+      "Symbol": "\u2665",
+      "Value": 3,
+      "LowValue": null,
+      "IsRed": true,
+      "IsHidden": false,
+      "IsFaceUp": true
+    },
+    {
+      "Rank": "7",
+      "Title": "\u0421\u0435\u043C\u0451\u0440\u043A\u0430",
+      "Suit": "\u0427\u0435\u0440\u0432\u0438",
+      "Symbol": "\u2665",
+      "Value": 7,
+      "LowValue": null,
+      "IsRed": true,
+      "IsHidden": false,
+      "IsFaceUp": true
+    },
+    {
+      "Rank": "2",
+      "Title": "\u0414\u0432\u043E\u0439\u043A\u0430",
+      "Suit": "\u0427\u0435\u0440\u0432\u0438",
+      "Symbol": "\u2665",
+      "Value": 2,
+      "LowValue": null,
+      "IsRed": true,
+      "IsHidden": false,
+      "IsFaceUp": true
+    },
+    {
+      "Rank": "9",
+      "Title": "\u0414\u0435\u0432\u044F\u0442\u043A\u0430",
+      "Suit": "\u0427\u0435\u0440\u0432\u0438",
+      "Symbol": "\u2665",
+      "Value": 9,
+      "LowValue": null,
+      "IsRed": true,
+      "IsHidden": false,
+      "IsFaceUp": true
+    }
+  ]
+}

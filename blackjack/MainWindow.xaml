@@ -279,7 +279,7 @@
                                Foreground="#F3EEDF"
                                FontSize="19"
                                FontWeight="Bold" />
-                    <TextBlock Text="ВЫ"
+                    <TextBlock Text="ИГРОК"
                                HorizontalAlignment="Center"
                                Foreground="#8FB3A4"
                                FontSize="13"
@@ -296,6 +296,8 @@
                 <Button x:Name="StandButton" Content="Хватит" Click="Stand_Click" />
                 <Button x:Name="DoubleButton" Content="Удвоить" Click="Double_Click" />
                 <Button x:Name="NewRoundButton" Content="Новый раунд" Click="NewRound_Click" />
+                <Button x:Name="SaveButton" Content="Сохранить" Click="Save_Click" />
+                <Button x:Name="LoadButton" Content="Загрузить" Click="Load_Click" />
             </StackPanel>
         </Border>
     </Grid>

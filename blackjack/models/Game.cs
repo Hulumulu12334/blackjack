@@ -12,7 +12,7 @@ namespace blackjack.models
     }
     public class Game
     {
-        public const int MinBet = 10;
+        public const int MinBet = 50;
         public const int StartBalance = 1000;
 
         private readonly Deck _deck;
@@ -204,6 +204,33 @@ namespace blackjack.models
             {
                 Bet = Balance;
             }
+        }
+        public GameSave ToSave()
+        {
+            return new GameSave
+            {
+                Balance = Balance,
+                Bet = Bet,
+                State = State,
+                Message = Message,
+                PlayerCards = PlayerCards.Select(card => card.CopyWithHidden()).ToList(),
+                DealerCards = DealerCards.Select(card => card.CopyWithHidden()).ToList()
+            };
+        }
+
+        /// <summary>Восстановить игру из сохранённого прогресса.</summary>
+        public void ApplySave(GameSave save)
+        {
+            Balance = save.Balance;
+            Bet = save.Bet;
+            State = save.State;
+            Message = save.Message;
+
+            PlayerCards.Clear();
+            PlayerCards.AddRange(save.PlayerCards);
+
+            DealerCards.Clear();
+            DealerCards.AddRange(save.DealerCards);
         }
         private void FinishRound()
         {

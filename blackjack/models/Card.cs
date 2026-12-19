@@ -31,32 +31,39 @@ namespace blackjack.models
                 IsHidden = false
             };
         }
-        public override string ToString() => $"{Rank}{Symbol} ({Suit})";
-        public class CardFile
+        public Card CopyWithHidden()
         {
-            public string DeckName { get; set; } = "";
-            public List<Card> Cards { get; set; } = new();
+            Card copy = Copy();
+            copy.IsHidden = IsHidden;
+            return copy;
         }
-        public static class CardLoader
+        public override string ToString() => $"{Rank}{Symbol} ({Suit})";
+        
+    }
+    public class CardFile
+    {
+        public string DeckName { get; set; } = "";
+        public List<Card> Cards { get; set; } = new();
+    }
+    public static class CardLoader
+    {
+        public static CardFile Load(string path)
         {
-            public static CardFile Load(string path)
+            if (!File.Exists(path))
             {
-                if (!File.Exists(path))
-                {
-                    throw new FileNotFoundException("Не найден файл с картами: " + path);
-                }
-
-                string json = File.ReadAllText(path);
-                JsonSerializerOptions options = new() { PropertyNameCaseInsensitive = true };
-                CardFile? file = JsonSerializer.Deserialize<CardFile>(json, options);
-
-                if (file == null || file.Cards.Count == 0)
-                {
-                    throw new InvalidDataException("В файле cards.json нет карт.");
-                }
-
-                return file;
+                throw new FileNotFoundException("Не найден файл с картами: " + path);
             }
+
+            string json = File.ReadAllText(path);
+            JsonSerializerOptions options = new() { PropertyNameCaseInsensitive = true };
+            CardFile? file = JsonSerializer.Deserialize<CardFile>(json, options);
+
+            if (file == null || file.Cards.Count == 0)
+            {
+                throw new InvalidDataException("В файле cards.json нет карт.");
+            }
+
+            return file;
         }
     }
 

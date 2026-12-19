@@ -1,14 +1,12 @@
 using blackjack.models;
+using Microsoft.Win32;
 using System.IO;
 using System.Windows;
 using static blackjack.models.Card;
 
 namespace Blackjack;
 
-/// <summary>
-/// Главное окно игры. Здесь кнопки связаны с правилами из класса Game,
-/// а карты из колоды показываются на столе.
-/// </summary>
+
 public partial class MainWindow : Window
 {
     private Game _game = null!;
@@ -20,10 +18,7 @@ public partial class MainWindow : Window
         LoadCards();
     }
 
-    /// <summary>
-    /// Загрузка карт из файла cards.json, который лежит рядом с программой.
-    /// Если файл не найден или испорчен — показываем сообщение и закрываемся.
-    /// </summary>
+   
     private void LoadCards()
     {
         string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "cards.json");
@@ -75,22 +70,75 @@ public partial class MainWindow : Window
 
     private void BetUp_Click(object sender, RoutedEventArgs e)
     {
-        _game.ChangeBet(10);
+        _game.ChangeBet(50);
         UpdateView();
     }
 
     private void BetDown_Click(object sender, RoutedEventArgs e)
     {
-        _game.ChangeBet(-10);
+        _game.ChangeBet(-50);
         UpdateView();
     }
+    private void Save_Click(object sender, RoutedEventArgs e)
+    {
+        SaveFileDialog dialog = new()
+        {
+            Title = "Сохранить прогресс",
+            Filter = "Сохранение блэкджека (*.json)|*.json|Все файлы (*.*)|*.*",
+            DefaultExt = ".json",
+            FileName = "blackjack_save.json"
+        };
 
-    /// <summary>
-    /// Обновление всех надписей и карт на экране после каждого хода.
-    /// </summary>
+        if (dialog.ShowDialog() != true)
+        {
+            return;
+        }
+
+        try
+        {
+            ProgressStorage.Save(dialog.FileName, _game.ToSave());
+            MessageBox.Show("Прогресс сохранён:\n" + dialog.FileName, "Сохранение",
+                MessageBoxButton.OK, MessageBoxImage.Information);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show("Не удалось сохранить прогресс.\n\n" + ex.Message,
+                "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+    private void Load_Click(object sender, RoutedEventArgs e)
+    {
+        OpenFileDialog dialog = new()
+        {
+            Title = "Загрузить прогресс",
+            Filter = "Сохранение блэкджека (*.json)|*.json|Все файлы (*.*)|*.*",
+            DefaultExt = ".json"
+        };
+
+        if (dialog.ShowDialog() != true)
+        {
+            return;
+        }
+
+        try
+        {
+            GameSave save = ProgressStorage.Load(dialog.FileName);
+            _game.ApplySave(save);
+            UpdateView();
+            MessageBox.Show("Прогресс загружен:\n" + dialog.FileName, "Загрузка",
+                MessageBoxButton.OK, MessageBoxImage.Information);
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show("Не удалось загрузить прогресс.\n\n" + ex.Message,
+                "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+        }
+    }
+
+
     private void UpdateView()
     {
-        // Списки карт перезаписываются целиком — так проще, чем следить за изменениями.
         DealerCardsList.ItemsSource = null;
         DealerCardsList.ItemsSource = _game.DealerCards;
 
